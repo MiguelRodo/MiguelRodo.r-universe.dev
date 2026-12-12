@@ -3,5 +3,15 @@
     "package": "renvvv",
     "url": "https://github.com/MiguelRodo/renvvv",
     "branch": "*release"
+  },
+  {
+    "package": "infra",
+    "url": "https://github.com/MiguelRodo/infra",
+    "branch": "*release"
+  },
+  {
+    "package": "repos",
+    "url": "https://github.com/MiguelRodo/repos",
+    "branch": "*release"
   }
 ]

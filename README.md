@@ -2,10 +2,10 @@
 
 [Browse packages](https://miguelrodo.r-universe.dev/packages) · [Build status](https://miguelrodo.r-universe.dev/builds)
 
-Install `renvvv` and its dependencies from R-universe and CRAN.
+Install `renvvv`, `projr` and their dependencies from R-universe and CRAN.
 
 ```r
-install.packages("renvvv", repos = c(
+install.packages(c("renvvv", "projr"), repos = c(
   "https://miguelrodo.r-universe.dev",
   "https://cloud.r-project.org"
 ))
@@ -13,4 +13,4 @@ install.packages("renvvv", repos = c(
 
 ## Package sources
 
-[packages.json](packages.json) tracks the latest GitHub release with `*release`.
+[packages.json](packages.json) tracks the latest GitHub releases of [renvvv](https://github.com/MiguelRodo/renvvv) and [SATVILab/projr](https://github.com/SATVILab/projr) with `*release`.
